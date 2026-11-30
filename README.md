@@ -1,5 +1,19 @@
 # metaengine-graphql-go-nethttp
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/graphql-go-nethttp) · [Go module](https://pkg.go.dev/github.com/meta-engine/metaengine-graphql-go-nethttp) · [Native releases](https://github.com/meta-engine/metaengine-graphql-go-nethttp/releases) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.Go.GraphQL.NetHttp)
+
+## Pinned MetaEngine CLI
+
+For `graphql/go-nethttp` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 Generate idiomatic Go `net/http` clients and models from GraphQL schemas.
 **Self-contained — no .NET runtime required.**
 
