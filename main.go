@@ -35,7 +35,7 @@ import (
 const (
 	repo           = "meta-engine/metaengine-graphql-go-nethttp"
 	binaryBase     = "metaengine-graphql-go-nethttp"
-	defaultVersion = "1.0.0"
+	defaultVersion = "1.1.0"
 	versionEnv     = "METAENGINE_GRAPHQL_GO_NETHTTP_VERSION"
 	baseURLEnv     = "METAENGINE_GRAPHQL_GO_NETHTTP_BASE_URL"
 )

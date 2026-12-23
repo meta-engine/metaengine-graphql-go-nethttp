@@ -19,6 +19,18 @@ Generate idiomatic Go `net/http` clients and models from GraphQL schemas.
 
 Part of [MetaEngine](https://metaengine.eu).
 
+## Upgrading to v1.1.0
+
+Use keyed model literals after regeneration. Recursive fields can refer to a smaller
+response type such as `*NodeReference` that contains only the selected fields.
+Nullable subscription events are pointers. Receive with `event, ok := <-events` and
+check `ok` before handling a nil event.
+
+Use a generated `WithVariables` method to distinguish omitted arguments from null
+and zero. For a nullable integer, leave the field unset to use a server default,
+pass `services.GraphQLNull[int32]()` to send null, or use
+`services.GraphQLValue(int32(0))` to send zero.
+
 ## Install
 
 **go install**
